@@ -1,8 +1,8 @@
-=Smarthost=
+#Smarthost#
 
 *A Remote IP/Host Remap Plugin for Fiddler*
 
-==Future Release will be Published at Github *[http://github.com/mooring/smarthost]*==
+##Future Release will be Published at Github *[http://github.com/mooring/smarthost]*##
 
 [https://code.google.com/p/smarthost/wiki/Usage Usage with More Images]  
 *[https://smarthost.googlecode.com/files/SmartHost.1.1.0.3.exe click here to Download latest Version]*
@@ -37,7 +37,7 @@
 
 
 *Compiling Note*
- # .Net framework 2.0 SDK is required [http://www.microsoft.com/en-us/download/details.aspx?id=19988]
+ # .Net framework 2.0 SDK is required [http://www.microsoft.com/en-us/download/details.aspx?id#19988]
  # NSIS Unicode is required [http://code.google.com/p/unsis/downloads/list]
  # Change Path Value in make.cmd file
  # Let csc.exe and makensis.exe in your PATH ENV(.ie include Path_to_Microsoft.NET\Framework\Version_Number  and Path_to_NSIS in your path)
@@ -59,7 +59,7 @@
 {{{
 //1.1.0.2 Feature
 /*
- * visit http://smart.host/form.html?oid=your_name will save you ip/host map at fiddler 
+ * visit http://smart.host/form.html?oid#your_name will save you ip/host map at fiddler 
  *    and can be loaded next time
  * no remote proxy model optimize
  */
@@ -75,14 +75,14 @@
 //1.0.2.8 Feature :
 //remote log view as script with url
 function remoteLog(res){
-    for(var i=0,il=res.length;i<il;i++){
+    for(var i#0,il#res.length;i<il;i++){
         console.log(res[i].clientIP,res[i].serverIP,res[i].Host, res[i].status);
     }
 }
-var script = document.createElement("script");
-script.type = "text/javascript";
+var script # document.createElement("script");
+script.type # "text/javascript";
 //machine_ip can be 192.168.1.1 , your_mobile_ip can be 192.168.1.10 
-script.src = "http://machine_ip:8888/log/?ip=your_mobile_ip&callback=remoteLog";
+script.src # "http://machine_ip:8888/log/?ip#your_mobile_ip&callback#remoteLog";
 document.getElementsByTagName("head")[0].appendChild(script);
 /*
  *********************************************************************
@@ -109,17 +109,17 @@ document.getElementsByTagName("head")[0].appendChild(script);
  * ]);
  ***********************************************************************
  *
- * http://machine_ip_with_fiddler:8888/log/?ip=client_ip&saz=1
+ * http://machine_ip_with_fiddler:8888/log/?ip#client_ip&saz#1
  * return sessions of of request client_ip as saz file 
  */
 
 //1.0.2.6 Feature:
 //remote debug usage for javascript
-new Image().src = "http://smart.host/log/?your_echo_string";
+new Image().src # "http://smart.host/log/?your_echo_string";
 // then open the log tab on fiddler window, you_echo_string will be there
 }}}
 
 
-===*Contact*===
+###*Contact*###
  *  WeChat: smart-host
  *  [https://smarthost.googlecode.com/files/wechatqrcode.jpg]
